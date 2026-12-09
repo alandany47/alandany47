@@ -1,5 +1,7 @@
 ### Hola, soy Alan
 
+> **English:** I'm Alan. I build custom software in Monterrey, Mexico with Respawn Lab: websites, quoting tools and internal tools for small businesses still running on Excel and WhatsApp.
+
 Hago software a la medida en Monterrey con [Respawn Lab](https://respawnlab.tech): sitios, cotizadores y herramientas internas para negocios que todavía llevan todo en Excel y WhatsApp.
 
 De día trabajo en administración y tesorería en una desarrolladora inmobiliaria. Casi todo lo que construyo sale de ahí: veo dónde se atora el trabajo y hago la herramienta.
